@@ -28,3 +28,36 @@ On Windows, run `.\registration_report.exe`.
 
 ## Built with
 C++ (GCC / MinGW)
+
+## Sample run
+Enter your full name: 
+mohammed amin abdikadir
+Enter your student ID: 
+TUK/06212P/2025S
+Enter the number of units you are taking: 
+6
+Enter mark for subject 1: 
+77
+Enter mark for subject 2: 
+68
+Enter mark for subject 3: 
+88
+Enter your budget: 
+70000
+Registration complete
+
+===== Report for mohammed amin abdikadir (TUK) =====
+Student ID:       TUK/06212P/2025S
+Units:            6
+Total fees:       51000.00 KSh
+Budget:           70000.00 KSh
+Balance:          19000.00 KSh
+Average mark:     77.67
+Grade:            A
+Units % 2:        0
+Last letter of name: r
+Valid ID:         true
+Passed all:       true
+Failed at least one: false
+Can afford:       true
+Registered:       true
